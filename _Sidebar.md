@@ -5,7 +5,7 @@ And you'll have to pick an investment from the trading plans
 If you are interested in investing and learning more, send me a direct email, Email: 
 Rollierollie35@gmail.com
 
-Pick and investment
+Pick and invest
 $400 - $2000
 
 $500 - $2500
