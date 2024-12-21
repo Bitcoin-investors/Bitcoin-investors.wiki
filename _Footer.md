@@ -1,0 +1,1 @@
+Cudo Miner is a cryptocurrency miner packed with features that help you earn as much money as possible from your laptop or PC. Cudo Miner is easy to install, safe on your hardware and secure to use.
