@@ -1,0 +1,1 @@
+[https://cgminer.info/](https://cgminer.info/)
